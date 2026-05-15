@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; margin: 0; }
+  body {
+    background: radial-gradient(ellipse at center, #0a0e1a 0%, #000000 100%);
+    color: #e4e4f0;
+    font-family: Inter, system-ui, sans-serif;
+    overflow: hidden;
+  }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+}
